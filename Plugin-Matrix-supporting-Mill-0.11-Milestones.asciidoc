@@ -5,10 +5,11 @@
 :mill-jacoco: {gh-lefou}/mill-jacoco[mill-jacoco]
 :mill-jbake: {gh-lefou}/mill-jbake[mill-jbake]
 :mill-kotlin: {gh-lefou}/mill-kotlin[mill-kotlin]
+:mill-mima: {gh-lolgab}/mill-mima[mill-mima]
 :mill-osgi: {gh-lefou}/mill-osgi[mill-osgi]
+:mill-scalablytyped: {gh-lolgab}/mill-scalablytyped[mill-scalablytyped]
 :mill-vaadin: {gh-lefou}/mill-vaadin[mill-vaadin]
 :mill-vcs-version: {gh-lefou}/mill-vcs-version[mill-vcs-version]
-:mill-mima: {gh-lolgab}/mill-mima[mill-mima]
 
 .Supported Mill versions
 |===
@@ -19,10 +20,11 @@
 | {mill-jacoco}            |   | x |(x)|(x)| - | - | - | x | x | - | -
 | {mill-jbake}             |   | - | - | - | - | - | - | x | x | x | x
 | {mill-kotlin}            | x |(x)|(x)|(x)|(x)|(x)| - | x | x | x |(x)
+| {mill-mima}              | x |(x)| - |(x)| - |(x)|(x)| x |   |   |
 | {mill-osgi}              |   | x |(x)|(x)| - | - | - | x | x | x | x 
+| {mill-scalablytyped}     | x |(x)|(x)| - | - | - |(x)| x |   |   |
 | {mill-vaadin}            | x |(x)|(x)|(x)| - | - | - | x | - | - | -
 | {mill-vcs-version}       |   | x |(x)|(x)|(x)|(x)|(x)| x | x | x | x
-| {mill-mima}              | x |(x)| - |(x)| - |(x)|(x)| x |   |   |
 |===
 
 x:: Supported by the latest (snapshot) release 
