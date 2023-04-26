@@ -1,0 +1,29 @@
+:gh-lefou: https://github.com/lefou
+:gh-lolgab: https://github.com/lolgab
+// lefou
+:mill-aspectj: https://github.com/lefou/mill-aspectj[mill-aspectj]
+:mill-integrationtest: https://github.com/lefou/mill-integrationtest[mill-integrationtest]
+:mill-jacoco: https://github.com/lefou/mill-jacoco[mill-jacoco]
+:mill-jbake: https://github.com/lefou/mill-jbake[mill-jbake]
+:mill-kotlin: https://github.com/lefou/mill-kotlin[mill-kotlin]
+:mill-osgi: https://github.com/lefou/mill-osgi[mill-osgi]
+:mill-vaadin: https://github.com/lefou/mill-vaadin[mill-vaadin]
+:mill-vcs-version: https://github.com/lefou/mill-vcs-version[mill-vcs-version]
+
+.Supported Mill versions
+|===
+| Plugin                   | 0.11.0-M8 | 0.11.0-M7 | 0.11.0-M6 | 0.11.0-M4 | 0.11.0-M3 | 0.11.0-M2 | 0.11.0-M1 | 0.10.x  | 0.9.x | 0.7.x / 0.8.0 | 0.6.x 
+
+| {mill-aspectj}           | | x | (x) | (x) | (x) | (x) | - | x | x | x | x
+| {mill-integrationtest}   | | x | (x) | (x) | (x) | (x) | (x) | x | x | x | x 
+| {mill-jacoco}            | | x | (x) | (x) | - | - | - | x | x | - | -
+| {mill-jbake}             | | - | - | - | - | - | - | x | x | x | x
+| {mill-kotlin}            | x | (x) | (x) | (x) | (x) | (x) | - | x | x | x | (x)
+| {mill-osgi}              | | x | (x) | (x) | - | - | - | x | x | x | x 
+| {mill-vaadin}            | x | (x) | (x) | (x) | - | - | - | x | - | - | -
+| {mill-vcs-version}       | | x | (x) | (x) | (x) | (x) | (x) | x | x | x | x
+|===
+
+x:: Supported by the latest (snapshot) release 
+(x):: Supported by a previous (snapshot) release
+-:: not supported
