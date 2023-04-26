@@ -1,14 +1,14 @@
 :gh-lefou: https://github.com/lefou
 :gh-lolgab: https://github.com/lolgab
-// lefou
-:mill-aspectj: https://github.com/lefou/mill-aspectj[mill-aspectj]
-:mill-integrationtest: https://github.com/lefou/mill-integrationtest[mill-integrationtest]
-:mill-jacoco: https://github.com/lefou/mill-jacoco[mill-jacoco]
-:mill-jbake: https://github.com/lefou/mill-jbake[mill-jbake]
-:mill-kotlin: https://github.com/lefou/mill-kotlin[mill-kotlin]
-:mill-osgi: https://github.com/lefou/mill-osgi[mill-osgi]
-:mill-vaadin: https://github.com/lefou/mill-vaadin[mill-vaadin]
-:mill-vcs-version: https://github.com/lefou/mill-vcs-version[mill-vcs-version]
+:mill-aspectj: {gh-lefou}/mill-aspectj[mill-aspectj]
+:mill-integrationtest: {gh-lefou}/mill-integrationtest[mill-integrationtest]
+:mill-jacoco: {gh-lefou}/mill-jacoco[mill-jacoco]
+:mill-jbake: {gh-lefou}/mill-jbake[mill-jbake]
+:mill-kotlin: {gh-lefou}/mill-kotlin[mill-kotlin]
+:mill-osgi: {gh-lefou}/mill-osgi[mill-osgi]
+:mill-vaadin: {gh-lefou}/mill-vaadin[mill-vaadin]
+:mill-vcs-version: {gh-lefou}/mill-vcs-version[mill-vcs-version]
+:mill-mima: {gh-lolgab}/mill-mima[mill-mima]
 
 .Supported Mill versions
 |===
@@ -22,6 +22,7 @@
 | {mill-osgi}              |   | x |(x)|(x)| - | - | - | x | x | x | x 
 | {mill-vaadin}            | x |(x)|(x)|(x)| - | - | - | x | - | - | -
 | {mill-vcs-version}       |   | x |(x)|(x)|(x)|(x)|(x)| x | x | x | x
+| {mill-mima}              | x |(x)| - |(x)| - |(x)|(x)| x |   |   |
 |===
 
 x:: Supported by the latest (snapshot) release 
