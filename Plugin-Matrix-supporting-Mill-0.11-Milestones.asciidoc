@@ -33,3 +33,4 @@
 x:: Supported by the latest (snapshot) release 
 (x):: Supported by a previous (snapshot) release
 -:: not supported
+o|| in progress
