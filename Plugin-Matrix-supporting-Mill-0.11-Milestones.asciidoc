@@ -17,20 +17,20 @@
 |===
 | Plugin | 0.11.0-M8 | 0.11.0-M7 | 0.11.0-M6 | 0.11.0-M4 | 0.11.0-M3 | 0.11.0-M2 | 0.11.0-M1 | 0.10.x  | 0.9.x | 0.7.x / 0.8.0 | 0.6.x 
 
-| {mill-aspectj}           |   | x |(x)|(x)|(x)|(x)| - | x | x | x | x
+| {mill-aspectj}           | https://github.com/lefou/mill-aspectj/pull/55[o]  | x |(x)|(x)|(x)|(x)| - | x | x | x | x
 | {mill-ci-release}        |   |   |   |   |   |   | x | x |   |   |   
-| {mill-integrationtest}   |   | x |(x)|(x)|(x)|(x)|(x)| x | x | x | x 
-| {mill-jacoco}            |   | x |(x)|(x)| - | - | - | x | x | - | -
+| {mill-integrationtest}   | https://github.com/lefou/mill-integrationtest/pull/147[o]  | x |(x)|(x)|(x)|(x)|(x)| x | x | x | x 
+| {mill-jacoco}            | https://github.com/lefou/mill-jacoco/pull/40[o] | x |(x)|(x)| - | - | - | x | x | - | -
 | {mill-jbake}             |   | - | - | - | - | - | - | x | x | x | x
 | {mill-kotlin}            | x |(x)|(x)|(x)|(x)|(x)| - | x | x | x |(x)
 | {mill-mima}              | x |(x)| - |(x)| - |(x)|(x)| x | x |   |
-| {mill-osgi}              |   | x |(x)|(x)| - | - | - | x | x | x | x 
+| {mill-osgi}              | https://github.com/lefou/mill-osgi/pull/115[o]  | x |(x)|(x)| - | - | - | x | x | x | x 
 | {mill-scalablytyped}     | x |(x)|(x)| - | - | - |(x)| x |   |   |
 | {mill-vaadin}            | x |(x)|(x)|(x)| - | - | - | x | - | - | -
-| {mill-vcs-version}       |   | x |(x)|(x)|(x)|(x)|(x)| x | x | x | x
+| {mill-vcs-version}       | https://github.com/lefou/mill-vcs-version/pull/102[o]  | x |(x)|(x)|(x)|(x)|(x)| x | x | x | x
 |===
 
 x:: Supported by the latest (snapshot) release 
 (x):: Supported by a previous (snapshot) release
 -:: not supported
-o|| in progress
+o:: in progress
