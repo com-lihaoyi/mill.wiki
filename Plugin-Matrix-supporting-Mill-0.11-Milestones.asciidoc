@@ -19,7 +19,7 @@
 
 | {mill-aspectj}           | https://github.com/lefou/mill-aspectj/pull/55[o]  | x |(x)|(x)|(x)|(x)| - | x | x | x | x
 | {mill-ci-release}        |   |   |   |   |   |   | x | x |   |   |   
-| {mill-integrationtest}   | https://github.com/lefou/mill-integrationtest/pull/147[o]  | x |(x)|(x)|(x)|(x)|(x)| x | x | x | x 
+| {mill-integrationtest}   | x | x |(x)|(x)|(x)|(x)|(x)| x | x | x | x 
 | {mill-jacoco}            | https://github.com/lefou/mill-jacoco/pull/40[o] | x |(x)|(x)| - | - | - | x | x | - | -
 | {mill-jbake}             |   | - | - | - | - | - | - | x | x | x | x
 | {mill-kotlin}            | x |(x)|(x)|(x)|(x)|(x)| - | x | x | x |(x)
