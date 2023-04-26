@@ -27,7 +27,7 @@
 | {mill-osgi}              | https://github.com/lefou/mill-osgi/pull/115[o]  | x |(x)|(x)| - | - | - | x | x | x | x 
 | {mill-scalablytyped}     | x |(x)|(x)| - | - | - |(x)| x |   |   |
 | {mill-vaadin}            | x |(x)|(x)|(x)| - | - | - | x | - | - | -
-| {mill-vcs-version}       | https://github.com/lefou/mill-vcs-version/pull/102[o]  | x |(x)|(x)|(x)|(x)|(x)| x | x | x | x
+| {mill-vcs-version}       | x | x |(x)|(x)|(x)|(x)|(x)| x | x | x | x
 |===
 
 x:: Supported by the latest (snapshot) release 
