@@ -3,6 +3,7 @@
 :gh-lolgab: https://github.com/lolgab
 :mill-aspectj: {gh-lefou}/mill-aspectj[mill-aspectj]
 :mill-ci-release: {gh-ckipp01}/mill-ci-release[mill-ci-release]
+:mill-crossplatform: {gh-lolgab}/mill-crossplatform[mill-crossplatform]
 :mill-integrationtest: {gh-lefou}/mill-integrationtest[mill-integrationtest]
 :mill-jacoco: {gh-lefou}/mill-jacoco[mill-jacoco]
 :mill-jbake: {gh-lefou}/mill-jbake[mill-jbake]
@@ -19,6 +20,7 @@
 
 | {mill-aspectj}           | https://github.com/lefou/mill-aspectj/pull/55[o]  | x |(x)|(x)|(x)|(x)| - | x | x | x | x
 | {mill-ci-release}        |   |   |   |   |   |   | x | x |   |   |   
+| {mill-crossplatform}     | x | x | x | - | x | - | x | x | - | - | - 
 | {mill-integrationtest}   | x | x |(x)|(x)|(x)|(x)|(x)| x | x | x | x 
 | {mill-jacoco}            | https://github.com/lefou/mill-jacoco/pull/40[o] | x |(x)|(x)| - | - | - | x | x | - | -
 | {mill-jbake}             |   | - | - | - | - | - | - | x | x | x | x
