@@ -16,7 +16,7 @@
 
 .Supported Mill versions
 |===
-| Plugin | 0.11.0-M9 | 0.11.0-M8 | 0.11.0-M7 | 0.11.0-M6 | 0.11.0-M4 | 0.11.0-M3 | 0.11.0-M2 | 0.11.0-M1 | 0.10.x  | 0.9.x | 0.7.x / 0.8.0 | 0.6.x 
+| Plugin | 0.11.0-M10 | 0.11.0-M9 | 0.11.0-M8 | 0.11.0-M7 | 0.11.0-M6 | 0.11.0-M4 | 0.11.0-M3 | 0.11.0-M2 | 0.11.0-M1 | 0.10.x  | 0.9.x | 0.7.x / 0.8.0 | 0.6.x 
 
 | {mill-aspectj}           | - | - | https://github.com/lefou/mill-aspectj/pull/55[o]  | x |(x)|(x)|(x)|(x)| - | x | x | x | x
 | {mill-ci-release}        | - | - |   |   |   |   |   |   | x | x |   |   |   
