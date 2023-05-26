@@ -25,7 +25,7 @@
 | {mill-jacoco}            | - | - | https://github.com/lefou/mill-jacoco/pull/40[o] | x |(x)|(x)| - | - | - | x | x | - | -
 | {mill-jbake}             | - | - |   | - | - | - | - | - | - | x | x | x | x
 | {mill-kotlin}            | - | - | x |(x)|(x)|(x)|(x)|(x)| - | x | x | x |(x)
-| {mill-mima}              | - | x |(x)|(x)| - |(x)| - |(x)|(x)| x | x |   |
+| {mill-mima}              | x | (x) |(x)|(x)| - |(x)| - |(x)|(x)| x | x |   |
 | {mill-osgi}              | - | - | https://github.com/lefou/mill-osgi/pull/115[o]  | x |(x)|(x)| - | - | - | x | x | x | x 
 | {mill-scalablytyped}     | - | x |(x)|(x)|(x)| - | - | - |(x)| x |   |   |
 | {mill-vaadin}            | - | - | x |(x)|(x)|(x)| - | - | - | x | - | - | -
