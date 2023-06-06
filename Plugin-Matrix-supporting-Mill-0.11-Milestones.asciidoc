@@ -16,20 +16,20 @@
 
 .Supported Mill 0.11 milestone versions
 |===
-| Plugin | 0.11.0-M10 | 0.11.0-M9 | 0.11.0-M8 | 0.11.0-M7 | 0.11.0-M6 | 0.11.0-M4 | 0.11.0-M3 | 0.11.0-M2 | 0.11.0-M1
+| Plugin | 0.11.0-M11 | 0.11.0-M10 | 0.11.0-M9 | 0.11.0-M8 | 0.11.0-M7 | 0.11.0-M6 | 0.11.0-M4 | 0.11.0-M3 | 0.11.0-M2 | 0.11.0-M1
 
-| {mill-aspectj}           | - | - | https://github.com/lefou/mill-aspectj/pull/55[o]  | x |(x)|(x)|(x)|(x)| -
-| {mill-ci-release}        | - | - |   |   |   |   |   |   | x
-| {mill-crossplatform}     | - | https://github.com/lolgab/mill-crossplatform/pull/18[o] | x | x | x | - | x | - | x
-| {mill-integrationtest}   | x | (x) | (x) | (x) |(x)|(x)|(x)|(x)|(x)
-| {mill-jacoco}            | - | - | https://github.com/lefou/mill-jacoco/pull/40[o] | x |(x)|(x)| - | - | -
-| {mill-jbake}             | - | - |   | - | - | - | - | - | -
-| {mill-kotlin}            | - | - | x |(x)|(x)|(x)|(x)|(x)| -
-| {mill-mima}              | x | (x) |(x)|(x)| - |(x)| - |(x)|(x)
-| {mill-osgi}              | - | - | https://github.com/lefou/mill-osgi/pull/115[o]  | x |(x)|(x)| - | - | -
-| {mill-scalablytyped}     | - | x |(x)|(x)|(x)| - | - | - |(x)
-| {mill-vaadin}            | - | - | x |(x)|(x)|(x)| - | - | -
-| {mill-vcs-version}       | x | (x) | (x) | (x) |(x)|(x)|(x)|(x)|(x)
+| {mill-aspectj}           | - | - | - | https://github.com/lefou/mill-aspectj/pull/55[o]  | x |(x)|(x)|(x)|(x)| -
+| {mill-ci-release}        | - | - | - |   |   |   |   |   |   | x
+| {mill-crossplatform}     | - | - | https://github.com/lolgab/mill-crossplatform/pull/18[o] | x | x | x | - | x | - | x
+| {mill-integrationtest}   | - | x | (x) | (x) | (x) |(x)|(x)|(x)|(x)|(x)
+| {mill-jacoco}            | x | - | - | - | x |(x)|(x)| - | - | -
+| {mill-jbake}             | - | - | - |   | - | - | - | - | - | -
+| {mill-kotlin}            | - | - | - | x |(x)|(x)|(x)|(x)|(x)| -
+| {mill-mima}              | x | (x) | (x) |(x)|(x)| - |(x)| - |(x)|(x)
+| {mill-osgi}              | - | - | - | https://github.com/lefou/mill-osgi/pull/115[o]  | x |(x)|(x)| - | - | -
+| {mill-scalablytyped}     | - | - | x |(x)|(x)|(x)| - | - | - |(x)
+| {mill-vaadin}            | - | - | - | x |(x)|(x)|(x)| - | - | -
+| {mill-vcs-version}       | x | (x) | (x) | (x) | (x) |(x)|(x)|(x)|(x)|(x)
 |===
 
 x:: Supported by the latest (snapshot) release 
