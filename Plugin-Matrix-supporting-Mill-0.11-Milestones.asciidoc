@@ -24,7 +24,7 @@
 | {mill-integrationtest}   | - | x | (x) | (x) | (x) |(x)|(x)|(x)|(x)|(x)
 | {mill-jacoco}            | x | - | - | - | x |(x)|(x)| - | - | -
 | {mill-jbake}             | - | - | - |   | - | - | - | - | - | -
-| {mill-kotlin}            | - | - | - | x |(x)|(x)|(x)|(x)|(x)| -
+| {mill-kotlin}            | (x) | - | - | (x) | (x) | (x) | (x) | (x) | (x) | -
 | {mill-mima}              | x | (x) | (x) |(x)|(x)| - |(x)| - |(x)|(x)
 | {mill-osgi}              | - | - | - | https://github.com/lefou/mill-osgi/pull/115[o]  | x |(x)|(x)| - | - | -
 | {mill-scalablytyped}     | x | - | (x) |(x)|(x)|(x)| - | - | - |(x)
