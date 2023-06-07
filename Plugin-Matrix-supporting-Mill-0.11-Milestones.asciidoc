@@ -21,7 +21,7 @@
 | {mill-aspectj}           | x | - | - | - | (x) |(x)|(x)|(x)|(x)| -
 | {mill-ci-release}        | - | x | - |   |   |   |   |   |   | (x)
 | {mill-crossplatform}     | - | - | https://github.com/lolgab/mill-crossplatform/pull/18[o] | x | (x) | (x) | - | (x) | - | (x)
-| {mill-integrationtest}   | - | x | (x) | (x) | (x) |(x)|(x)|(x)|(x)|(x)
+| {mill-integrationtest}   | x | (x) | (x) | (x) | (x) |(x)|(x)|(x)|(x)|(x)
 | {mill-jacoco}            | x | - | - | - | x |(x)|(x)| - | - | -
 | {mill-jbake}             | - | - | - |   | - | - | - | - | - | -
 | {mill-kotlin}            | x | - | - | (x) | (x) | (x) | (x) | (x) | (x) | -
