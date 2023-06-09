@@ -1,6 +1,7 @@
 :gh-ckipp01: https://github.com/ckipp01
 :gh-lefou: https://github.com/lefou
 :gh-lolgab: https://github.com/lolgab
+:gh-scala-steward-org: https://github.com/scala-steward-org
 :mill-aspectj: {gh-lefou}/mill-aspectj[mill-aspectj]
 :mill-ci-release: {gh-ckipp01}/mill-ci-release[mill-ci-release]
 :mill-crossplatform: {gh-lolgab}/mill-crossplatform[mill-crossplatform]
@@ -13,6 +14,7 @@
 :mill-scalablytyped: {gh-lolgab}/mill-scalablytyped[mill-scalablytyped]
 :mill-vaadin: {gh-lefou}/mill-vaadin[mill-vaadin]
 :mill-vcs-version: {gh-lefou}/mill-vcs-version[mill-vcs-version]
+:scala-steward: {gh-scala-steward-org}/mill-plugin[scala-steward-mill-plugin]
 
 .Supported Mill 0.11 milestone versions
 |===
@@ -30,6 +32,7 @@
 | {mill-scalablytyped}     | x | (x) | - | (x) |(x)|(x)|(x)| - | - | - |(x)
 | {mill-vaadin}            | - | x | - | - | (x) |(x)|(x)|(x)| - | - | -
 | {mill-vcs-version}       | x | (x) | (x) | (x) | (x) | (x) |(x)|(x)|(x)|(x)|(x)
+| {scala-steward}          | x | - | - | - |   | - | - | - | - | - | -
 |===
 
 x:: Supported by the latest (snapshot) release 
