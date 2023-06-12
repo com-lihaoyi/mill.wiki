@@ -30,7 +30,7 @@
 | {mill-mima}              | x | (x) | (x) | (x) |(x)|(x)| - |(x)| - |(x)|(x)
 | {mill-osgi}              | - | - | - | - | https://github.com/lefou/mill-osgi/pull/115[o]  | x |(x)|(x)| - | - | -
 | {mill-scalablytyped}     | x | (x) | - | (x) |(x)|(x)|(x)| - | - | - |(x)
-| {mill-vaadin}            | - | x | - | - | (x) |(x)|(x)|(x)| - | - | -
+| {mill-vaadin}            | x | (x) | - | - | (x) |(x)|(x)|(x)| - | - | -
 | {mill-vcs-version}       | x | (x) | (x) | (x) | (x) | (x) |(x)|(x)|(x)|(x)|(x)
 | {scala-steward}          | x | - | - | - |   | - | - | - | - | - | -
 |===
