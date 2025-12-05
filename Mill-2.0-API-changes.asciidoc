@@ -9,7 +9,7 @@ Loose and completely non-committal list of changes for Mill 2.x, that can't be a
 
 == Cleanups
 
-* Remove deprecated API
+* Remove deprecated API (add concrete locations here, so we don't overlook them)
 * Remove binary-compatibility shims and compatibility workarounds (often their names end with `0`)
 
 
