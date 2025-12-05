@@ -13,6 +13,7 @@ Loose and completely non-committal list of changes for Mill 2.x, that can't be a
 ** Use sites of `@deprecated` annotation
 ** Use sites of `@unroll` annotation
 ** [ ] `VisualizeModule.classpath`
+** [ ] `CoursierModule.repositoryTask0`
 
 
 * Remove binary-compatibility shims and compatibility workarounds (often their names end with `0`)
