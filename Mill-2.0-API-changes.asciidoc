@@ -10,7 +10,8 @@ Loose and completely non-committal list of changes for Mill 2.x, that can't be a
 == Cleanups
 
 * Remove deprecated API
-** All places where a `@deprecated` is used
+** Use sites of `@deprecated` annotation
+** Use sites of `@unroll` annotation
 ** [ ] `VisualizeModule.classpath`
 
 
