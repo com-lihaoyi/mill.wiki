@@ -1,2 +1,15 @@
 = Loose and completely non-committal list of changes for Mill 2.x
 
+Changes, that can't applied before 2.x because they would break either current behavoir or binary compatibility.
+
+== Build Changes
+
+* Don't generate `static` forwarders for methods in `object`s. Instead, use the `@static` annotation can be used to explicitly mark methods meant to be `static`.
+** scalac option: `-Xno-forwarders`
+** https://github.com/com-lihaoyi/mill/pull/5521#issuecomment-3296306218
+
+== Cleanups
+
+== API Changes
+
+== Internal changes
