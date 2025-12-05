@@ -1,0 +1,2 @@
+= Loose and completely non-committal list of changes for Mill 2.x
+
