@@ -1,6 +1,4 @@
-= Loose and completely non-committal list of changes for Mill 2.x
-
-Changes, that can't applied before 2.x because they would break either current behavoir or binary compatibility.
+Loose and completely non-committal list of changes for Mill 2.x, that can't be applied before 2.x, because they would break either current behavior or binary compatibility.
 
 == Build Changes
 
