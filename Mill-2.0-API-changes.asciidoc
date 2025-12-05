@@ -12,8 +12,10 @@ Loose and completely non-committal list of changes for Mill 2.x, that can't be a
 * Remove deprecated API
 ** Use sites of `@deprecated` annotation
 ** Use sites of `@unroll` annotation
+* Explicit code locations:
 ** [ ] `VisualizeModule.classpath`
 ** [ ] `CoursierModule.repositoryTask0`
+** [ ]  `JavaModule.coursierDependency` and `JavaModule.coursierDependency0`
 
 
 * Remove binary-compatibility shims and compatibility workarounds (often their names end with `0`)
