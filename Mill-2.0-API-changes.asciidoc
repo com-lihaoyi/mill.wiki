@@ -11,6 +11,8 @@ Loose and completely non-committal list of changes for Mill 2.x, that can't be a
 
 * Remove deprecated API
 ** All places where a `@deprecated` is used
+** [ ] `VisualizeModule.classpath`
+
 
 * Remove binary-compatibility shims and compatibility workarounds (often their names end with `0`)
 
