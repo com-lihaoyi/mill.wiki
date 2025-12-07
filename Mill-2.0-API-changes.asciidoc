@@ -12,7 +12,7 @@ Loose and completely non-committal list of changes for Mill 2.x, that can't be a
 * Remove deprecated API
 ** Use sites of `@deprecated` annotation
 ** Use sites of `@unroll` annotation
-** Search for "bin-compat", "shim", "TODO", "FIXME"
+** Search for "deprecated", "bin-compat", "shim", "TODO", "FIXME"
 * Explicit code locations:
 ** [ ] `VisualizeModule.classpath`
 ** [ ] `CoursierModule.repositoryTask0`
