@@ -31,5 +31,7 @@ Loose and completely non-committal list of changes for Mill 2.x, that can't be a
 
 == Internal changes
 
+* Change the cache format to map known root paths to placeholders, making the whole cache dir relocateable: https://github.com/com-lihaoyi/mill/pull/6031
+
 * In `Module` traits, generate `super`-stubs for all inherited tasks, so overriding tasks at a later point is not a binary breaking change due to the missing `super`-stub.
 ** Discussion: https://github.com/com-lihaoyi/mill/discussions/5873[Improve binary-compatible Task overriding]
