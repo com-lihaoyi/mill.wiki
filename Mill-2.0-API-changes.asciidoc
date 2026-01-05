@@ -29,6 +29,8 @@ Loose and completely non-committal list of changes for Mill 2.x, that can't be a
 
 * Overhaul the JVM compile tasks, so they better can use each other
 
+* `AssemblyModule`: Add a `assemblyManifest` to be used by `assembly`, instead of the current `manifest` (which main purpose it to be used by `jar`): https://github.com/com-lihaoyi/mill/issues/2729
+
 == Internal changes
 
 * Change the cache format to map known root paths to placeholders, making the whole cache dir relocateable: https://github.com/com-lihaoyi/mill/pull/6031
