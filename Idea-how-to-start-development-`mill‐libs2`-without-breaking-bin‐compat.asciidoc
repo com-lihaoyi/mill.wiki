@@ -1,0 +1,19 @@
+This is one way, we could start developing `mill-libs2`.
+
+== Why we want to keep binary compatibility
+
+TBD
+
+== What to keep
+
+* Mill API
+* Mill Runner
+* Mill Libs 1
+
+== Goals / What to add
+
+* Mill Libs 2 
+** Refactor `JavaModule` to use `Opts` instead of `Seq[String]`
+** Cleanup cruft and the various `xxx0` tasks
+** generate `super`-stubs for each derived task in a module
+** Introduce life-tasks/commands, e.g. move current compile to `compiled` and let `compile` be a placeholder for whatever needs to be compiled
