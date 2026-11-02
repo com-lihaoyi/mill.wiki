@@ -17,3 +17,13 @@ TBD
 ** Cleanup cruft and the various `xxx0` tasks
 ** generate `super`-stubs for each derived task in a module
 ** Introduce life-tasks/commands, e.g. move current compile to `compiled` and let `compile` be a placeholder for whatever needs to be compiled
+** Keep libs 2 a fork of libs 1, so that improvements to the one can be easily ported to the other, at least at for a while
+
+== How
+
+* Start a new branch
+** Rename the artifact-name for all `libs` modules to `libs2`
+** Add a ways to build those modules against an released `Mill 1.x` version
+* In the 1.x branch
+** use git-subtree to bind the new branch into the workspace
+** in required, rewrite some build-scripts and build libs2 as part of libs1
